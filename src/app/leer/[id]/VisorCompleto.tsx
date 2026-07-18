@@ -85,7 +85,6 @@ function usePanOnDrag(ref: React.RefObject<HTMLElement | null>) {
     window.addEventListener('mouseup', onMouseUp);
     window.addEventListener('mousemove', onMouseMove);
     return () => {
-      el.removeMouseDownListener?.();
       el.removeEventListener('mousedown', onMouseDown);
       window.removeEventListener('mouseup', onMouseUp);
       window.removeEventListener('mousemove', onMouseMove);
